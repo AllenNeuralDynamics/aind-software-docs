@@ -12,6 +12,8 @@
 
 [Process data](process_data.md) using our per-modality standard pipelines.
 
+[Build a pipeline](hpc_pipelines.md) that runs on Code Ocean, the HPC and a single machine.
+
 ```{toctree}
 :hidden:
 
@@ -20,4 +22,5 @@ acquire_data
 calibration
 upload_data
 process_data
+hpc_pipelines
 ```
